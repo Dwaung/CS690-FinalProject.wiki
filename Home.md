@@ -59,3 +59,8 @@ A Day in the Life of Lily
 * UC5: Budget Tracking – User tracks spending on takeout vs. home-cooked meals.
 * [FR9: User can input cost of takeout](https://github.com/Dwaung/CS690-FinalProject/issues/9)
 * [FR10: System displays total monthly savings](https://github.com/Dwaung/CS690-FinalProject/issues/10)
+
+**3. Constraints**
+* UI: Console-based.
+
+* Framework: .NET 10.
