@@ -42,7 +42,7 @@ _**A Day in the Life of Lily**_
 ***
 
 ## 1. Business Requirement
-* The project aims to provide a lightweight, console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans (1-2 days) to reduce food waste and impulse takeout spending.
+* The project aims to provide a quick console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans for at least 2 days to reduce food waste and impulse takeout spending.
 
 ---
 
