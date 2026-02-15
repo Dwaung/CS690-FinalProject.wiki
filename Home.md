@@ -30,3 +30,20 @@ A Day in the Life of Lily
 **Evening**
 
 > Back home, Lily stares at the random groceries she bought. She flips through a cookbook but doesn’t find anything that matches the ingredients she has on hand. Frustrated, she throws together a basic pasta dish and vows to get more organized someday.
+***
+***
+***
+
+**1. Business Requirement**
+* The project aims to provide a lightweight, console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans (1-2 days) to reduce food waste and impulse takeout spending
+
+**2. Use Cases**
+* UC1: Inventory Management – User logs current ingredients.
+
+* UC2: Short-term Planning – User generates a meal plan for the next 24-48 hours.
+
+* UC3: Grocery List Generation – User creates a list based on missing ingredients for a specific dish.
+
+* UC4: Recipe Matching – System suggests recipes based on "on-hand" items.
+
+* UC5: Budget Tracking – User tracks spending on takeout vs. home-cooked meals.
