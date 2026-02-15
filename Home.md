@@ -8,7 +8,7 @@ Welcome to the CS690-FinalProject wiki!
 3. [Constraints](#3-constraints)
 4. [Prioritization Reasoning](#4-prioritization-reasoning)
 
-A Day in the Life of Lily
+_**A Day in the Life of Lily**_
 
 **Morning**
 
