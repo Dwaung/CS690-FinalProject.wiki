@@ -42,7 +42,7 @@ _**A Day in the Life of Lily**_
 ***
 
 ## 1. Business Requirement
-* The project aims to provide a quick console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans for at least 2 days to reduce food waste and impulse takeout spending.
+* The project aims to provide a quick console-based meal planning assistant that allows users to manage ingredients and generate short term meal plans for at least 2 days to reduce food waste and impulse takeout spending.
 
 ---
 
@@ -53,7 +53,7 @@ _**A Day in the Life of Lily**_
 * [FR1: User can add ingredient name and quantity](https://github.com/Dwaung/CS690-FinalProject/issues/1)
 * [FR2: User can view list of current items](https://github.com/Dwaung/CS690-FinalProject/issues/2)
 
-### UC2: Short-term Planning
+### UC2: Short term Planning
 *User generates a meal plan for the next 24-48 hours.*
 * [FR3: User can select a date range](https://github.com/Dwaung/CS690-FinalProject/issues/3)
 * [FR4: System displays meal suggestions](https://github.com/Dwaung/CS690-FinalProject/issues/4)
@@ -65,12 +65,12 @@ _**A Day in the Life of Lily**_
 * [FR6: User can export missing items to list](https://github.com/Dwaung/CS690-FinalProject/issues/6)
 
 ### UC4: Recipe Matching
-*System suggests recipes based on "on-hand" items.*
+*System suggests recipes based on items already obtained.*
 * [FR7: System filters recipes based on "On-Hand" items](https://github.com/Dwaung/CS690-FinalProject/issues/7)
 * [FR8: User can view step-by-step instructions](https://github.com/Dwaung/CS690-FinalProject/issues/8)
 
 ### UC5: Budget Tracking
-*User tracks spending on takeout vs. home-cooked meals.*
+*User tracks spending on takeout vs. home cooked meals.*
 * [FR9: User can input cost of takeout](https://github.com/Dwaung/CS690-FinalProject/issues/9)
 * [FR10: System displays total monthly savings](https://github.com/Dwaung/CS690-FinalProject/issues/10)
 
