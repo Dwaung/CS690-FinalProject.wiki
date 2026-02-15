@@ -1,5 +1,12 @@
 Welcome to the CS690-FinalProject wiki!
 
+[**Home**](https://github.com/Dwaung/CS690-FinalProject/wiki/Home) | [**Issues**](https://github.com/Dwaung/CS690-FinalProject/issues) | [**Prototype**](https://github.com/Dwaung/CS690-FinalProject/wiki/Prototype)
+
+##Table of Contents
+1. [Business Requirement](#1-business-requirement)
+2. [Use Cases](#2-use-cases)
+3. [Constraints](#3-constraints)
+4. [Prioritization Reasoning](#4-prioritization-reasoning)
 
 A Day in the Life of Lily
 
@@ -34,33 +41,48 @@ A Day in the Life of Lily
 ***
 ***
 
-**1. Business Requirement**
-* The project aims to provide a lightweight, console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans (1-2 days) to reduce food waste and impulse takeout spending
+## 1. Business Requirement
+* The project aims to provide a lightweight, console-based meal planning assistant that allows users to manage ingredients and generate short-term meal plans (1-2 days) to reduce food waste and impulse takeout spending.
 
-**2. Use Cases**
-* UC1: Inventory Management – User logs current ingredients.
+---
+
+## 2. Use Cases
+
+### UC1: Inventory Management
+*User logs current ingredients.*
 * [FR1: User can add ingredient name and quantity](https://github.com/Dwaung/CS690-FinalProject/issues/1)
 * [FR2: User can view list of current items](https://github.com/Dwaung/CS690-FinalProject/issues/2)
 
-* UC2: Short-term Planning – User generates a meal plan for the next 24-48 hours.
+### UC2: Short-term Planning
+*User generates a meal plan for the next 24-48 hours.*
 * [FR3: User can select a date range](https://github.com/Dwaung/CS690-FinalProject/issues/3)
 * [FR4: System displays meal suggestions](https://github.com/Dwaung/CS690-FinalProject/issues/4)
 * [NFR1: Performance - Suggestions must generate quickly](https://github.com/Dwaung/CS690-FinalProject/issues/11)
 
-* UC3: Grocery List Generation – User creates a list based on missing ingredients for a specific dish.
+### UC3: Grocery List Generation
+*User creates a list based on missing ingredients for a specific dish.*
 * [FR5: System identifies missing ingredients](https://github.com/Dwaung/CS690-FinalProject/issues/5)
 * [FR6: User can export missing items to list](https://github.com/Dwaung/CS690-FinalProject/issues/6)
 
-* UC4: Recipe Matching – System suggests recipes based on "on-hand" items.
+### UC4: Recipe Matching
+*System suggests recipes based on "on-hand" items.*
 * [FR7: System filters recipes based on "On-Hand" items](https://github.com/Dwaung/CS690-FinalProject/issues/7)
 * [FR8: User can view step-by-step instructions](https://github.com/Dwaung/CS690-FinalProject/issues/8)
 
-
-* UC5: Budget Tracking – User tracks spending on takeout vs. home-cooked meals.
+### UC5: Budget Tracking
+*User tracks spending on takeout vs. home-cooked meals.*
 * [FR9: User can input cost of takeout](https://github.com/Dwaung/CS690-FinalProject/issues/9)
 * [FR10: System displays total monthly savings](https://github.com/Dwaung/CS690-FinalProject/issues/10)
 
-**3. Constraints**
-* UI: Console-based.
+---
 
-* Framework: .NET 10.
+## 3. Constraints
+* **UI:** Console-based.
+* **Framework:** .NET 10.
+
+---
+
+## 4. Prioritization Reasoning
+* **High Priority:**  Focuses on the core problem: knowing what is in the fridge.
+* **Medium Priority:**  Focuses on the short-term planning Lily requested.
+* **Low Priority:**  Budgeting is a secondary goal.
