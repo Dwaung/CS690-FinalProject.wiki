@@ -1,6 +1,6 @@
 # User Interface Design
 
-The following screenshots demonstrate the Console-based User Interface for the Meal Planner application.
+The following screenshots demonstrate the User Interface for the Meal Planner application.
 
 ### Main Menu and Navigation
 <img width="459" height="472" alt="Main Menu" src="https://github.com/user-attachments/assets/6f96bf8c-cc12-4caf-98c8-e4cd11dfe53e" />
