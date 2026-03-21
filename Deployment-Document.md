@@ -44,5 +44,5 @@ This document describes how to install, configure, and run the **MealPlan** cons
 
 | Issue | Solution |
 | :--- | :--- |
-| **Missing CSV Files** | If the app crashes on startup, ensure `inventory.csv` (add items for inventory: name, quantity) and `recipes.csv` exist in the root folder. The system uses these to load your "On-Hand" items. |
+| **Missing CSV Files** | If the app crashes on startup, ensure `inventory.csv` (add items for inventory: name, quantity) and `recipes.csv` exist in the root folder. The system uses these to load your "On-Hand" items. Add to this location Downloads\Mealplan\bin\Debug\net10.0 |
 | **Data Not Saving** | Verify that the application folder has **Write Permissions** enabled for the current user. |
