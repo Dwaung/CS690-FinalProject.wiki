@@ -31,7 +31,7 @@ This document describes how to install, configure, and run the **MealPlan** cons
 1.  Open your terminal or command prompt.
 2.  Navigate to the directory where you extracted the files:
     ```bash
-    cd path/to/MealPlan
+    cd Downloads\Mealplan\bin\Debug\net10.0
     ```
 3.  Execute the application using the .NET CLI:
     ```bash
