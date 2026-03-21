@@ -37,6 +37,10 @@ This document describes how to install, configure, and run the **MealPlan** cons
     ```bash
     dotnet Mealplan.dll
     ```
+
+---
+inventory.csv needs to be in or added to this location : **Downloads\Mealplan\bin\Debug\net10.0**
+
 ---
 _**Add to inventory.csv for testing**_
 * Name,Quantity
