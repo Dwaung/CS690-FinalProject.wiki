@@ -1,21 +1,21 @@
 ## Navigation
 The application operates through a central menu system. You can navigate between the following core modules by using arrows.
 
-### 1. Daily Tracker (`RunTracker`)
+### 1. Daily Tracker 
 The **Tracker** is your primary dashboard for organizing your meals.
 * **Function:** Displays the meals assigned to the current day.
 
-### 2. Inventory Management (`RunInventoryMenu`)
+### 2. Inventory Management 
 Use the **Inventory Menu** to keep your digital pantry up to date.
 * **View Stock:** See a full list of ingredients currently stored in `inventory.csv`.
 * **Update Items:** Manually add or remove items to reflect what you actually have in your kitchen.
 
-### 3. Store & Shopping List (`RunStore`)
+### 3. Store & Shopping List 
 The **Store** module automates your shopping preparation by comparing what you *need* vs. what you *have*.
 * **Requirement Check:** The system cross-references your planned meals against the ingredients listed in `recipes.csv`.
 * **Shopping List:** It identifies missing items and generates a list of what needs to be purchased.
 
-### 4. Meal History (`ShowHistory`)
+### 4. Meal History 
 The **History** module provides a log of your past activity.
 * **Review:** View a chronological list of meals you have completed.
 * **Tracking:** Helps you track your eating habits over time using the data stored in `tracker.csv`.
