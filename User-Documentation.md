@@ -1,5 +1,5 @@
 ## Navigation
-The application operates through a central menu system. You can navigate between the following core modules by entering the corresponding number at the command prompt.
+The application operates through a central menu system. You can navigate between the following core modules by using arrows.
 
 ### 1. Daily Tracker (`RunTracker`)
 The **Tracker** is your primary dashboard for organizing your meals.
