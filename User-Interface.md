@@ -11,5 +11,4 @@ The following screenshots demonstrate the User Interface for the Meal Planner ap
 
 <img width="1322" height="905" alt="Weekly View" src="https://github.com/user-attachments/assets/eb5b67c8-8e8a-4840-a103-e5c8ca89d46d" />
 
-### User Prompts and Input
 <img width="833" height="781" alt="Input Prompts" src="https://github.com/user-attachments/assets/251f224a-26a2-4b0f-ab79-779e9b065b5b" />
