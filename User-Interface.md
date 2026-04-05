@@ -7,7 +7,8 @@ The following screenshots demonstrate the User Interface for the Meal Planner ap
 
 ### Meal Management & Details
 <img width="793" height="1083" alt="Meal Details" src="https://github.com/user-attachments/assets/f500a6e2-d676-47d3-b7a0-1934c0dff245" />
-<img width="999" height="1061" alt="Screenshot 2026-02-24 012849" src="https://github.com/user-attachments/assets/dc97f48a-1804-441a-94a6-e691cf2b47dd" />
+
+<img width="1383" height="989" alt="image" src="https://github.com/user-attachments/assets/5df15d9c-3be2-49ae-88b2-904308c2c086" />
 
 <img width="304" height="279" alt="image" src="https://github.com/user-attachments/assets/77a2243f-74b7-44cb-86a9-6fe83642d1b9" />
 
