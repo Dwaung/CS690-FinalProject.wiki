@@ -23,6 +23,8 @@ This document describes how to install, configure, and run the **MealPlan** cons
         * `inventory.csv`
         * `recipes.csv`
         * `tracker.csv`
+        * `purchases.csv`
+
 
 ---
 
