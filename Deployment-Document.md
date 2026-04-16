@@ -44,7 +44,7 @@ This document describes how to install, configure, and run the **MealPlan** cons
 inventory.csv needs to be in or added to this location : **Downloads\Mealplan\bin\Debug\net10.0**
 
 ---
-_**Add to inventory.csv for testing**_
+_**If not there, add to inventory.csv for testing**_
 * Name,Quantity
 * Shrimp,306
 * Boneless skinless chicken breasts,6
