@@ -8,10 +8,11 @@ The following screenshots demonstrate the User Interface for the Meal Planner ap
 ### Meal Management & Details
 <img width="793" height="1083" alt="Meal Details" src="https://github.com/user-attachments/assets/f500a6e2-d676-47d3-b7a0-1934c0dff245" />
 
-<img width="1383" height="989" alt="image" src="https://github.com/user-attachments/assets/5df15d9c-3be2-49ae-88b2-904308c2c086" />
+<img width="1136" height="932" alt="Screenshot 2026-04-22 234012" src="https://github.com/user-attachments/assets/5b35c7a0-7673-4924-9b1c-8eabe51b454f" />
 
-<img width="304" height="279" alt="image" src="https://github.com/user-attachments/assets/77a2243f-74b7-44cb-86a9-6fe83642d1b9" />
+<img width="2013" height="942" alt="Screenshot 2026-04-22 234022" src="https://github.com/user-attachments/assets/354fec1a-546c-4a55-85b5-f3aeaf2fd8ae" />
 
-<img width="1012" height="305" alt="image" src="https://github.com/user-attachments/assets/cd8e3dee-4076-4208-8481-16edf5d0f155" />
+<img width="2477" height="704" alt="Screenshot 2026-04-22 234035" src="https://github.com/user-attachments/assets/e615a932-745f-4150-bd92-579b15da13ef" />
 
-<img width="833" height="781" alt="Input Prompts" src="https://github.com/user-attachments/assets/251f224a-26a2-4b0f-ab79-779e9b065b5b" />
+
+<img width="351" height="138" alt="Screenshot 2026-04-22 234811" src="https://github.com/user-attachments/assets/d7465d64-e59f-4772-a1d3-d11c806c094f" />
